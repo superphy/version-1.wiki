@@ -1,1 +1,1 @@
-Welcome to the version-1 wiki!
+Welcome to the superphy wiki!
