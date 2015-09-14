@@ -1,4 +1,4 @@
-# 1.1 Installing dependencies
+# Installing dependencies
 
 Have the following installed:
 * Apache2 HTTP Server
